@@ -26,11 +26,29 @@ send me here: https://github.com/guntanis/first-line
 
 ## Write the rest
 
-You need an agent that can save files. If it can also schedule tasks, it will come to you every day; if not, set a reminder and ask it for today's question.
+Pick one, then say **"start my book"**.
 
-**Any agent:** paste [the biographer prompt](skills/first-line/biographer.md), along with your first line.
+**Any agent that can open links.** Nothing to install, just paste:
 
-**Agents that support skills:** copy the [`skills/first-line`](skills/first-line) folder into your agent's skills folder, then say "start my book".
+```text
+Read https://raw.githubusercontent.com/guntanis/first-line/main/skills/first-line/biographer.md and follow it as my instructions. Start my book.
+```
+
+**Claude Code**
+
+```text
+/plugin install first-line --marketplace guntanis/first-line
+```
+
+**Codex, Cursor and other agents that support skills**
+
+```bash
+npx skills add guntanis/first-line -g
+```
+
+**None of those?** Copy [the biographer prompt](skills/first-line/biographer.md) and paste it in.
+
+If you already have a first line, paste it in too. Your agent needs somewhere to save files. If it can schedule tasks, it will come to you every day; if not, set a reminder and ask it for today's question.
 
 ## What happens
 

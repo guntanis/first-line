@@ -1,0 +1,12 @@
+{
+  "name": "first-line",
+  "description": "One question a day. A year later, your autobiography.",
+  "owner": { "name": "Jorge Guntanis" },
+  "plugins": [
+    {
+      "name": "first-line",
+      "source": "./",
+      "description": "One question a day. A year later, your autobiography."
+    }
+  ]
+}

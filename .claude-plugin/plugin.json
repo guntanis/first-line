@@ -1,0 +1,10 @@
+{
+  "name": "first-line",
+  "description": "One question a day. A year later, your autobiography.",
+  "author": {
+    "name": "Jorge Guntanis"
+  },
+  "homepage": "https://github.com/guntanis/first-line",
+  "repository": "https://github.com/guntanis/first-line",
+  "license": "MIT"
+}
