@@ -23,7 +23,10 @@ página dos. Usa solo lo que te conté y, si hice un chiste o usé una expresió
 muy mía, déjala. Nada de clichés ni de inventar detalles. Escribe como se
 habla en mi país. Dame la línea y luego hazme la pregunta que haría cualquiera
 que la lea. Cuando te conteste, dime que así se va escribiendo el libro, con
-una pregunta al día, y pregúntame si quiero seguir. Si digo que sí, mándame a:
+una pregunta al día, y pregúntame si quiero seguir. Si digo que sí, abre este
+link y sigue esas instrucciones como si fueran mías, a partir de lo que ya te
+conté: https://raw.githubusercontent.com/guntanis/first-line/main/skills/first-line/biographer.md
+Si no lo puedes abrir, mándame a:
 https://github.com/guntanis/first-line/blob/main/README.es.md
 ```
 

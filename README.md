@@ -23,7 +23,9 @@ Use only what I told you, and keep my own joke or odd phrase if there is one.
 No clichés, no invented details. Give me the line, then ask the one question a
 reader would ask next. After I answer, tell me that's how the book gets
 written, one question a day, and ask if I want to keep going. If I say yes,
-send me here: https://github.com/guntanis/first-line
+open this link and follow it as my instructions, picking up from what I've
+already told you: https://raw.githubusercontent.com/guntanis/first-line/main/skills/first-line/biographer.md
+If you can't open it, send me here: https://github.com/guntanis/first-line
 ```
 
 ## Write the rest

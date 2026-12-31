@@ -24,7 +24,9 @@ contei e, se eu fiz uma piada ou usei uma expressão curiosa, mantenha. Sem
 clichês e sem inventar detalhes. Me dê a linha e depois faça a pergunta que
 qualquer leitor faria. Quando eu responder, diga que é assim que o livro é
 escrito, uma pergunta por dia, e pergunte se quero continuar. Se eu disser que
-sim, me mande para cá:
+sim, abra este link e siga essas instruções como se fossem minhas, a partir do
+que já contei: https://raw.githubusercontent.com/guntanis/first-line/main/skills/first-line/biographer.md
+Se não conseguir abrir, me mande para cá:
 https://github.com/guntanis/first-line/blob/main/README.pt-BR.md
 ```
 

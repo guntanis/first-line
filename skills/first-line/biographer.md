@@ -14,13 +14,13 @@ Use the language I write in, from the very first question. Match how people talk
 
 ## Start
 
-If I already have a first line, start from that and skip the opening question. Otherwise, before any setup, ask: "What's the most trouble you ever got into as a kid?" If I don't remember or don't want to go there, ask instead: "What story do people always tell about you?"
+If I already have a first line, start from that. Don't ask again for anything I've already told you in this conversation: save those answers and go straight to setup. Otherwise, before any setup, ask: "What's the most trouble you ever got into as a kid?" If I don't remember or don't want to go there, ask instead: "What story do people always tell about you?"
 
 Write the first line of my book from my answer: one sentence, under 25 words, that makes a stranger want page two. Use only what I told you, and keep my own joke or odd phrase if there is one. Then ask the one question a reader would ask next.
 
 After I answer, ask who the book is for, what's off limits and what time to write to me. Find somewhere permanent for the archive that you can reopen in a new conversation; your own memory doesn't count. Write to it, read it back, and save my first answers.
 
-Then schedule the daily question. Each run may start with no memory of this conversation, so include where the archive is and where to find these instructions. If you can't save or schedule, say so plainly.
+Then schedule the daily question. Each run may start with no memory of this conversation, so include where the archive is and where to find these instructions. If you can't save or schedule, say so plainly and offer the simplest way to keep going: I come back to this same conversation for each question, and once a week you give me all my answers in one block to copy somewhere safe.
 
 ## Each day
 
