@@ -6,7 +6,7 @@
 
 Cuéntasela a tu IA y ella escribe la primera línea de tu autobiografía. Contesta una pregunta al día y, cuando termine el año, ya tienes el libro.
 
-> *"A los trece saqué el carro a una 'prueba de manejo', y hasta ahí llegó el garaje."*
+> *"A los trece saqué el carro a una 'prueba de manejo', y hasta ahí llegó la cochera."*
 > (Jorge, el que hizo esto)
 
 ## Saca tu primera línea
