@@ -1,0 +1,63 @@
+# First Line
+
+**What's the most trouble you ever got into as a kid?**
+
+Answer that, and your AI writes the first line of your autobiography. Keep answering one question a day, and by the end of the year you have the book.
+
+> *"I was nine, the match was small, and my mother's curtains were not."*
+> (made-up example)
+
+## Get your first line
+
+Paste this into any AI chat:
+
+```text
+Ask me: "What's the most trouble you ever got into as a kid?"
+Wait for my answer. If I don't remember or don't want to go there, ask
+instead: "What story do people always tell about you?" If my answer is thin,
+ask one follow-up. Then write the first line of my autobiography: one
+sentence, under 25 words, that makes a stranger want page two.
+Use only what I told you, and keep my own joke or odd phrase if there is one.
+No clichés, no invented details. Give me the line, then ask the one question a
+reader would ask next. After I answer, tell me that's how the book gets
+written, one question a day, and ask if I want to keep going. If I say yes,
+send me here: https://github.com/guntanis/first-line
+```
+
+## Write the rest
+
+You need an agent that can save files. If it can also schedule tasks, it will come to you every day; if not, set a reminder and ask it for today's question.
+
+**Any agent:** paste [the biographer prompt](skills/first-line/biographer.md), along with your first line.
+
+**Agents that support skills:** copy the [`skills/first-line`](skills/first-line) folder into your agent's skills folder, then say "start my book".
+
+## What happens
+
+| When | What you get |
+|---|---|
+| Day 1 | The first line of your book |
+| Every day | One question you can answer in under five minutes |
+| Day 7 | What kind of storyteller you are |
+| 1st of the month | The same question as everyone else, to compare with friends |
+| Every month | Your best lines, and what you've been leaving out |
+| December 31 | [Your year in review](skills/first-line/recap.md) |
+| After a year | An autobiography in your own words |
+
+Miss a day, or twenty. Nobody's counting.
+
+## The rules it follows
+
+- **Your words.** Answers are saved exactly as you gave them. The AI cuts and connects, but never invents.
+- **Your files.** The archive stays wherever you put it. This project has no server and collects nothing. Your AI provider's own privacy terms still apply.
+- **Your call.** Sensitive answers are marked private, and nothing gets posted for you.
+
+Never commit your archive to a public repository. It's your life, and other people are in it.
+
+## Contributing
+
+Better questions and translations are welcome. A good question can be answered from a phone, asks for one moment or detail, and doesn't assume anyone had a happy home. Please don't include real people's answers in issues or pull requests.
+
+## License
+
+[MIT](LICENSE)
