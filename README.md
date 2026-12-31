@@ -4,8 +4,8 @@
 
 Answer that, and your AI writes the first line of your autobiography. Keep answering one question a day, and by the end of the year you have the book.
 
-> *"I was nine, the match was small, and my mother's curtains were not."*
-> (made-up example)
+> *"At thirteen I took the car for a 'test drive,' and that was the end of the garage."*
+> (Jorge, who made this)
 
 ## Get your first line
 
