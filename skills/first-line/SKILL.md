@@ -1,6 +1,6 @@
 ---
 name: first-line
-description: Asks one short question a day about the user's life and turns a year of answers into an autobiography. Use when the user says "start my book", or wants their first line, today's question, to answer one, a monthly page, a year-end recap, or to draft their life story, memoir or autobiography.
+description: Asks one short question a day about the user's life and turns a year of answers into an autobiography. Use when the user says "start my book" in any language, or wants their first line, today's question, to answer one, a monthly page, a year-end recap, or to draft their life story, memoir or autobiography.
 ---
 
 # First Line

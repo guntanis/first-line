@@ -1,5 +1,7 @@
 # First Line
 
+English · [Español](README.es.md) · [Português](README.pt-BR.md)
+
 **What's the most trouble you ever got into as a kid?**
 
 Answer that, and your AI writes the first line of your autobiography. Keep answering one question a day, and by the end of the year you have the book.
@@ -75,6 +77,8 @@ Never commit your archive to a public repository. It's your life, and other peop
 ## Contributing
 
 Better questions and translations are welcome. A good question can be answered from a phone, asks for one moment or detail, and doesn't assume anyone had a happy home. Please don't include real people's answers in issues or pull requests.
+
+To add a language, translate this page as `README.<language>.md` and link it at the top. The prompts stay in English on purpose: the agent already answers in your language, and one copy is easier to keep good than ten.
 
 ## License
 

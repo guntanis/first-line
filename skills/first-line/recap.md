@@ -17,6 +17,6 @@ Reread my whole archive and make my year in review: 8 vertical cards, one idea e
 
 Then make one summary card that works on its own.
 
-Quote me exactly. Count from the archive, with code if you can. If you can't count something, leave the number out. No AI commentary, praise or life lessons. Use "my grandmother", not her name, unless I approve it. Leave out private entries. Show me everything first and post nothing.
+Make the cards in the language I use in my answers. Quote me exactly. Count from the archive, with code if you can. If you can't count something, leave the number out. No AI commentary, praise or life lessons. Use "my grandmother", not her name, unless I approve it. Leave out private entries. Show me everything first and post nothing.
 
 End with: "What's your first line? https://github.com/guntanis/first-line"
